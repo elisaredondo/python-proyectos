@@ -1,35 +1,25 @@
 # Proyectos en Python
 
-Colección incremental de proyectos en Python, desde los fundamentos del lenguaje y la Programación Orientada a Objetos (POO) hasta análisis de datos, Machine Learning, Web Scraping e integración con APIs.
+Colección incremental de proyectos en Python, desde los fundamentos del lenguaje y la Programación Orientada a Objetos (POO) hasta análisis de datos, Machine Learning, Web Scraping e integración con APIs. *(En desarrollo activo.)*
 
 ## Proyectos completados
 
 - [x] **01 · Creador de Nombres** (`dia-01-creador-nombres/`): `input`/`print`, manejo básico de cadenas y formateo (`proyecto_creador_nombres.py`).
 - [x] **02 · Calculador de Comisiones** (`dia-02-calculador-comisiones/`): tipos numéricos, *casting*, operadores, redondeo y *f-strings* (`proyecto_calculador_comisiones.py`).
-- [x] **03 · Analizador de Texto** (`dia-03-analizador-texto/`): indexación, *slicing*, métodos de cadenas, listas, diccionarios, tuplas, `sets` y booleanos (`proyecto_analizador_texto.py`).
+- [x] **03 · Analizador de Texto** (`dia-03-analizador-de-texto/`): indexación, *slicing*, métodos de cadenas, listas, diccionarios, tuplas, `sets` y booleanos (`proyecto_analizador_texto.py`).
 - [x] **04 · Control de Flujo** (`dia-04-control-de-flujo/`): operadores lógicos, condicionales (`if`/`elif`/`else`, `match`), bucles (`for`/`while`), comprensión de listas y `random` (`proyecto_adivina_el_numero.py`).
-## Estructura del repositorio
 
-```text
-python-total-16-dias/
-├── .gitignore
-├── README.md
-├── dia-01-creador-nombres/
-│   └── proyecto_creador_nombres.py
-├── dia-02-calculador-comisiones/
-│   └── proyecto_calculador_comisiones.py
-├── dia-03-analizador-texto/
-│   └── proyecto_analizador_texto.py
-└── dia-04-control-de-flujo/
-    └── proyecto_adivina_el_numero.py
-```
+## Próximos pasos
+
+Ampliación progresiva con funciones, gestión de archivos y rutas (`pathlib`), POO, módulos, excepciones y *testing*, librería estándar, Web Scraping, aplicaciones web en Streamlit, análisis de datos, Machine Learning, visión artificial, desarrollo con Pygame e integración con APIs e IA generativa.
 
 ## Stack tecnológico
 
 - **Lenguaje:** Python 3
 - **Entorno de desarrollo:** Visual Studio Code
 - **Control de versiones:** Git, GitHub
+- **Próximas librerías y herramientas:** Jupyter Notebooks, Pandas, Matplotlib, `scikit-learn`, `requests`, `BeautifulSoup`, Streamlit, Pygame, DeepFace, API de Gemini
 
 ## Contexto
 
-Proyectos propios organizados de forma como portfolio de aprendizaje, tomando como base los temas de *Python Total* (Federico Garay, Udemy).
+Proyectos propios desarrollados de forma incremental como portfolio de aprendizaje, tomando como base los contenidos de *Python Total* (Federico Garay, Udemy).
