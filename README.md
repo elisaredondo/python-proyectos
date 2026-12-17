@@ -8,7 +8,7 @@ Colección incremental de proyectos en Python, desde los fundamentos del lenguaj
 - [x] **02 · Calculador de Comisiones** (`dia-02-calculador-comisiones/`): tipos numéricos, *casting*, operadores, redondeo y *f-strings* (`proyecto_calculador_comisiones.py`).
 - [x] **03 · Analizador de Texto** (`dia-03-analizador-de-texto/`): indexación, *slicing*, métodos de cadenas, listas, diccionarios, tuplas, `sets` y booleanos (`proyecto_analizador_texto.py`).
 - [x] **04 · Control de Flujo** (`dia-04-control-de-flujo/`): operadores lógicos, condicionales (`if`/`elif`/`else`, `match`), bucles (`for`/`while`), comprensión de listas y `random` (`proyecto_adivina_el_numero.py`).
-- [x] **05 · Funciones** (`dia-05-funciones-ahorcado/`): definición de funciones (`def`), parámetros, `return`, ámbito de variables (*scope*), argumentos indefinidos (`*args`, `**kwargs`), interacción entre funciones y `random.choice` (`proyecto_ahorcado.py`, `heladeria.py`).
+- [x] **05 · Funciones** (`dia-05-funciones-ahorcado/`): definición de funciones (`def`), parámetros, `return`, ámbito de variables (*scope*), argumentos indefinidos (`*args`, `**kwargs`), interacción entre funciones y `random.choice` (`proyecto_ahorcado.py`).
 
 ## Próximos pasos
 
