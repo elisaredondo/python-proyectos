@@ -1,6 +1,6 @@
 # Proyectos y Laboratorios en Python
 
-Colección incremental de prácticas y proyectos en Python, desde los fundamentos del lenguaje y la Programación Orientada a Objetos (POO) hasta análisis de datos, Machine Learning, Web Scraping e integración con APIs.
+Colección de prácticas y proyectos en Python, desde los fundamentos del lenguaje y la Programación Orientada a Objetos (POO) hasta análisis de datos, Machine Learning, Web Scraping e integración con APIs.
 
 ## Progreso
 
@@ -52,4 +52,4 @@ python-total-16-dias/
 Código y prácticas organizados de forma incremental como portfolio de aprendizaje, tomando como base el temario de *Python Total* (Federico Garay, Udemy).
 ## Contexto
 
-Código, ejercicios y laboratorios desarrollados a partir del curso *Python Total* (Federico Garay, Udemy), organizados de forma incremental como portfolio técnico.
+Código, ejercicios y laboratorios desarrollados a partir del curso *Python Total* (Federico Garay, Udemy), organizados de forma como portfolio técnico.
