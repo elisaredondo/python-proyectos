@@ -9,7 +9,7 @@ Colección incremental de proyectos en Python, desde los fundamentos del lenguaj
 - [x] **03 · Analizador de Texto** (`dia-03-analizador-de-texto/`): indexación, *slicing*, métodos de cadenas, listas, diccionarios, tuplas, `sets` y booleanos (`proyecto_analizador_texto.py`).
 - [x] **04 · Control de Flujo** (`dia-04-control-de-flujo/`): operadores lógicos, condicionales (`if`/`elif`/`else`, `match`), bucles (`for`/`while`), comprensión de listas y `random` (`proyecto_adivina_el_numero.py`).
 - [x] **05 · Funciones** (`dia-05-funciones/`): definición de funciones (`def`), parámetros, `return`, ámbito de variables (*scope*), argumentos indefinidos (`*args`, `**kwargs`), interacción entre funciones y `random.choice` (`proyecto_ahorcado.py`, `heladeria.py`).
-- [ ] 
+
 ## Próximos pasos
 
 Ampliación progresiva con funciones, gestión de archivos y rutas (`pathlib`), POO, módulos, excepciones y *testing*, librería estándar, Web Scraping, aplicaciones web en Streamlit, análisis de datos, Machine Learning, visión artificial, desarrollo con Pygame e integración con APIs e IA generativa.
