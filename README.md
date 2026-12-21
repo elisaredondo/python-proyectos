@@ -6,7 +6,7 @@ Portfolio de programas funcionales en Python resueltos por cuenta propia, combin
 
 Proyectos diseñados y planteados por iniciativa propia fuera de los enunciados del curso:
 
-- [ ] **`proyectos-propios/tienda-perros/`** *(en desarrollo)*: Aplicación modular de consola para gestionar catálogo, stock y ventas de una tienda de perros con persistencia en archivos locales (`pathlib` y JSON en `datos/`).
+-- [ ] **`proyectos-propios/centro-mascotas/`** *(en desarrollo)*: Aplicación modular de consola para gestionar un centro de mascotas (perros y gatos): tienda de productos con control de stock y ventas, y citas de peluquería y veterinario con persistencia en archivos locales (`pathlib` y JSON en `datos/`).
 
 ## Proyectos de aprendizaje (`Proyectos-aprendizaje/`)
 
