@@ -34,7 +34,4 @@ Bloques y proyectos pendientes de pulir, documentar y publicar aquí: POO, excep
 
 ## Contexto
 
-Los retos numerados (`dia-01` a `dia-05`, etc.) corresponden a los planteamientos de *Python Total* (Federico Garay, Udemy), con código de elaboración propia. En los proyectos personales, tanto el planteamiento como el código son propios.
-## Contexto
-
 Los retos numerados (`dia-01` a `dia-05`, etc.) corresponden a los planteamientos de *Python Total* (Federico Garay, Udemy), con código de elaboración propia. En los proyectos personales, tanto el planteamiento como el código son propios. Se ha utilizado IA únicamente como apoyo de edición para revisar la redacción, el formato Markdown y la legibilidad de las anotaciones y la documentación.
