@@ -7,3 +7,7 @@ class Solution2:
             else:
                 return True
         return False
+
+#a la función le pasamos una lista de integers.
+# para cada numero, comprobamos si no está en el set vistos, y lo añadimos.
+# Si síq ue está, retornamos true, si acabsmos la lista y el set, nos retorna false (no hay ningún duplicado)
