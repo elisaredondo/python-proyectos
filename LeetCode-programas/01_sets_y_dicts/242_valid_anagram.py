@@ -17,3 +17,8 @@ class Solution5:
             return True
         else:
             return False
+
+# Tenemos dos string y la función nos devolverá un booleano. 
+# Primero, para cada letra en s, si la letra no está en conteo_s (que al principio está vacío), añade una clave, que será dicha letra, con un valor 1.
+# Si si que existe ya dicha clva,e lo que se hace es que se suma 1 al valor (cuantas veces hemos visto una letra).
+#Hacemos lo mismo para la otra string y finalmente comporbamos si ambos diccionarios son iguales, si es así, nos retorna true, si no, false.
