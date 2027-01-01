@@ -20,3 +20,8 @@ class Solution5:
                 return False
 
         return True
+
+# tenemos dos stringws. Creamos dos diccionarios. Para cada ltra en el string 1, comprobamos si no está en el contenedor 1, si no está , añadimos una clave con dicha letra y un value 1.
+# Si sí que está, sumamos 1 al value. Hacemos lo mismo con el otro string. 
+#Sacamos los items del diccionario, para obtener clave y valor, y comprobamos si la clave no está en contenedor 2, o el valor de dicha clave es menor, nos retorna falso, porque no 
+#podremos crear la palabra con las letras de la otra. Si todo va bien, simpelmente retorna True.
